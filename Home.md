@@ -1,5 +1,8 @@
 ```sh
-git clone --recursive https://github.com/osdomotics/osd-contiki # alternative: piccaso/osd-contiki
+git clone --recursive https://github.com/osdomotics/osd-contiki
+
+# if you have problems with the osd version, try some branches
+# from https://github.com/piccaso/osd-contiki/wiki
 
 # connect your device and find out the name (dmesg/etc)
 docker run --rm -it --device /dev/ttyUSB0 -v $PWD/osd-contiki:/src 0xff/opentrigger-osd-contiki-buildenv

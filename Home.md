@@ -23,6 +23,12 @@ make TARGET=osd-merkur-256 AVRDUDE_PORT=/dev/ttyUSB0 flash
 ```
 in some branches an older version can be found in `/src/examples/osd/triggerboard`
 
+### View Debug Messages
+```sh
+screen /dev/ttyUSB0 38400
+```
+this will reset contiki
+
 ### Router firmware
 ```sh
 cd /src/examples/osd/rpl-border-router

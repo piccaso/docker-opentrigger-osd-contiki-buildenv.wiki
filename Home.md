@@ -5,6 +5,11 @@ git clone --recursive https://github.com/osdomotics/osd-contiki
 if you have problems with the osd version, try some branches from [piccaso/osd-contiki](https://github.com/piccaso/osd-contiki/wiki).  
 they are probably not as up to date as the osdomotics fork but have been tested.
 
+the contiki os history is quite large, if you are not planing any development it should be sufficient to shallow-clone a single branch:
+```sh
+git clone --recursive -b rgb-blink-rebase-2017-02-11 --single-branch --depth 1 git@github.com:piccaso/osd-contiki.git
+``` 
+
 ## Start the container
 connect your device and find out the name (`dmesg`/etc...)
 ```sh
@@ -52,3 +57,4 @@ Make sure that your Pi _does not do anything_ else when you flash.
 [OpenTrigger Gitbook](https://acolono.gitbooks.io/opentrigger/content/)  
 [Official SDK Setup Documentation (German)](http://wiki.osdomotics.com/doku.php/de:tutorials:installation_contiki_ide_linux)  
 [Official Wiki (German)](http://wiki.osdomotics.com/doku.php/de:projekte:open-trigger)
+[piccaso/osd-contiki](https://github.com/piccaso/osd-contiki)

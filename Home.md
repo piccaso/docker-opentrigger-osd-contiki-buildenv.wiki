@@ -27,7 +27,7 @@ in some branches an older version can be found in `/src/examples/osd/triggerboar
 ```sh
 screen /dev/ttyUSB0 38400
 ```
-this will reset contiki
+this will reset contiki but if you kill `screen` (`^a K`) it will continue to run
 
 ### Router firmware
 ```sh

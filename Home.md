@@ -8,7 +8,8 @@ they are probably not as up to date as the osdomotics fork but have been tested.
 ## Start the container
 connect your device and find out the name (`dmesg`/etc...)
 ```sh
-docker run --rm -it --device /dev/ttyUSB0 -v $PWD/osd-contiki:/src 0xff/opentrigger-osd-contiki-buildenv
+cd osd-contiki
+docker run --rm -it --device /dev/ttyUSB0 -v $PWD:/src 0xff/opentrigger-osd-contiki-buildenv
 ```
 if your version of docker does not support device you might get away with `--privileged`.
 

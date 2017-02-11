@@ -56,5 +56,5 @@ Make sure that your Pi _does not do anything_ else when you flash.
 [OpenTrigger.com](http://opentrigger.com/)  
 [OpenTrigger Gitbook](https://acolono.gitbooks.io/opentrigger/content/)  
 [Official SDK Setup Documentation (German)](http://wiki.osdomotics.com/doku.php/de:tutorials:installation_contiki_ide_linux)  
-[Official Wiki (German)](http://wiki.osdomotics.com/doku.php/de:projekte:open-trigger)
+[Official Wiki (German)](http://wiki.osdomotics.com/doku.php/de:projekte:open-trigger)  
 [piccaso/osd-contiki](https://github.com/piccaso/osd-contiki)

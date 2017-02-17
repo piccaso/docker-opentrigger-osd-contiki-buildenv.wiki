@@ -11,7 +11,7 @@ git clone --recursive -b rgb-blink-rebase-2017-02-11 --single-branch --depth 1 g
 ``` 
 
 ## Start the container
-connect your device and find out the name (`dmesg`/etc...)
+connect your device and find out the name (`dmesg`/etc...) replace `/dev/ttyUSB*` with your device.
 ```sh
 cd osd-contiki
 docker run --rm -it --device /dev/ttyUSB0 -v $PWD:/src 0xff/opentrigger-osd-contiki-buildenv

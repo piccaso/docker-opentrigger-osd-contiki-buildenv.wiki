@@ -43,6 +43,9 @@ make TARGET=osd-merkur-256 AVRDUDE_PORT=/dev/ttyUSB0 flash
 
 ## Notes
 
+### Settings
+Channel, PanID, etc... can be found in `/platform/osd-merkur-256/params.h` or `project-conf.h`.
+
 ### Error while Reading/Writing eeprom
 ATOW the eeprom is not in use, so you can ignore these errors.
 

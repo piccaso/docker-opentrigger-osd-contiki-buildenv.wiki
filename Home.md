@@ -24,7 +24,7 @@ if your version of docker does not support device you might get away with `--pri
 ```sh
 cd /src/examples/osd/opentrigger-board
 make TARGET=osd-merkur-256 clean
-make TARGET=osd-merkur-256 AVRDUDE_PORT=/dev/ttyUSB0 flash
+make TARGET=osd-merkur-256 AVRDUDE_PORT=/dev/ttyUSB0 NUM_LEDS=1 flash
 ```
 in some branches an older version can be found in `/src/examples/osd/triggerboard`
 
